@@ -1,0 +1,10 @@
+{
+  "name": "日程調整アプリ",
+  "short_name": "日程調整",
+  "description": "簡単に日程を調整できるWebアプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "orientation": "portrait-primary"
+}
